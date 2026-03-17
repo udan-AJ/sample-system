@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sample Record System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Sample Record Entry</h2>
+    <form id="sampleForm">
+        <input type="text" id="supplier" placeholder="Supplier" required>
+        <input type="text" id="ingredient" placeholder="Ingredient/Commodity" required>
+        <input type="date" id="samplingDate" required>
+        <input type="text" id="lorryNumber" placeholder="Lorry Number" required>
+        <input type="number" id="moisture" placeholder="Moisture %" step="0.1">
+        <textarea id="remark" placeholder="Remarks"></textarea>
+        <button type="submit">Save Sample</button>
+    </form>
+
+    <hr>
+
+    <h3>Saved Records</h3>
+    <table border="1" id="recordTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Date</th>
+                <th>Supplier</th>
+                <th>Ingredient</th>
+                <th>Lorry No</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div id="printSection" style="display:none;">
+        <div id="labelContent" style="border: 2px solid black; padding: 20px; width: 300px;">
+            <h3 style="text-align:center;">Sample Label</h3>
+            <p><strong>ID:</strong> <span id="lblId"></span></p>
+            <p><strong>Date:</strong> <span id="lblDate"></span></p>
+            <p><strong>Lorry:</strong> <span id="lblLorry"></span></p>
+            <p><strong>No. of Bags:</strong> _________</p>
+            <br>
+            <p><strong>Signature:</strong> ________________</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
